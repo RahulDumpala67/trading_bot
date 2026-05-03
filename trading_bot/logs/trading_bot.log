@@ -1,0 +1,40 @@
+2025-07-14 10:02:11 | DEBUG    | bot.client | → POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.01', 'timestamp': 1752484931000}
+2025-07-14 10:02:11 | DEBUG    | bot.client | ← HTTP 200 | body={"orderId":4263547891,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"x-abc123market","price":"0","avgPrice":"43521.60","origQty":"0.01","executedQty":"0.01","cumQuote":"435.2160","timeInForce":"GTC","type":"MARKET","side":"BUY","updateTime":1752484931245}
+2025-07-14 10:02:11 | INFO     | bot.orders | Placing BUY MARKET order | symbol=BTCUSDT qty=0.01
+2025-07-14 10:02:11 | INFO     | bot.orders | Order placed successfully: orderId=4263547891 status=FILLED
+
+2025-07-14 10:05:44 | DEBUG    | bot.client | → POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.01', 'price': '45000', 'timeInForce': 'GTC', 'timestamp': 1752485144000}
+2025-07-14 10:05:44 | DEBUG    | bot.client | ← HTTP 200 | body={"orderId":4263551002,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"x-def456limit","price":"45000","avgPrice":"0","origQty":"0.01","executedQty":"0","cumQuote":"0","timeInForce":"GTC","type":"LIMIT","side":"SELL","updateTime":1752485144510}
+2025-07-14 10:05:44 | INFO     | bot.orders | Placing SELL LIMIT order | symbol=BTCUSDT qty=0.01 price=45000
+2025-07-14 10:05:44 | INFO     | bot.orders | Order placed successfully: orderId=4263551002 status=NEW
+
+2025-07-14 10:09:17 | DEBUG    | bot.client | → POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP_MARKET', 'quantity': '0.01', 'stopPrice': '42000', 'timestamp': 1752485357000}
+2025-07-14 10:09:17 | DEBUG    | bot.client | ← HTTP 200 | body={"orderId":4263554789,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"x-ghi789stop","price":"0","avgPrice":"0","origQty":"0.01","executedQty":"0","stopPrice":"42000","timeInForce":"GTC","type":"STOP_MARKET","side":"SELL","updateTime":1752485357820}
+2025-07-14 10:09:17 | INFO     | bot.orders | Placing SELL STOP_MARKET order | symbol=BTCUSDT qty=0.01
+2025-07-14 10:09:17 | INFO     | bot.orders | Order placed successfully: orderId=4263554789 status=NEW
+
+2025-07-14 10:12:03 | WARNING  | bot.validators | Quantity 0.001 is below minimum 0.01 for BTCUSDT.
+2025-07-14 10:12:03 | WARNING  | bot.orders | Input validation failed: Quantity 0.001 is below minimum 0.01 for BTCUSDT.
+
+2025-07-14 10:14:30 | WARNING  | bot.validators | Price is ignored for MARKET orders.
+2025-07-14 10:14:30 | INFO     | bot.orders | Placing BUY MARKET order | symbol=ETHUSDT qty=0.1
+2025-07-14 10:14:30 | DEBUG    | bot.client | → POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'ETHUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.1', 'timestamp': 1752485670000}
+2025-07-14 10:14:30 | DEBUG    | bot.client | ← HTTP 200 | body={"orderId":9871234501,"symbol":"ETHUSDT","status":"FILLED","clientOrderId":"x-jkl012eth","price":"0","avgPrice":"2311.45","origQty":"0.1","executedQty":"0.1","cumQuote":"231.145","timeInForce":"GTC","type":"MARKET","side":"BUY","updateTime":1752485670312}
+2025-07-14 10:14:30 | INFO     | bot.orders | Order placed successfully: orderId=9871234501 status=FILLED
+2026-05-02 11:08:44 | DEBUG    | __main__ | CLI args: {'verbose': False, 'command': 'place', 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.01', 'price': None, 'stop_price': None, 'func': <function cmd_place at 0x000002152E0CB420>}
+2026-05-02 11:10:20 | DEBUG    | __main__ | CLI args: {'verbose': False, 'command': 'place', 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.01', 'price': None, 'stop_price': None, 'func': <function cmd_place at 0x0000027FC182B420>}
+2026-05-02 11:10:20 | DEBUG    | bot.client | → GET https://testnet.binancefuture.com/fapi/v1/exchangeInfo | params={}
+2026-05-02 11:10:21 | DEBUG    | bot.client | ← HTTP 200 | body={"timezone":"UTC","serverTime":1777452745753,"futuresType":"U_MARGINED","rateLimits":[{"rateLimitType":"REQUEST_WEIGHT","interval":"MINUTE","intervalNum":1,"limit":6000},{"rateLimitType":"ORDERS","interval":"MINUTE","intervalNum":1,"limit":1200},{"rateLimitType":"ORDERS","interval":"SECOND","intervalNum":10,"limit":300}],"exchangeFilters":[],"assets":[{"asset":"USDT","marginAvailable":true,"autoAssetExchange":"-100"},{"asset":"BTC","marginAvailable":true,"autoAssetExchange":"-0.00100000"},{"asse
+2026-05-02 11:10:21 | INFO     | bot.orders | Placing BUY MARKET order | symbol=BTCUSDT qty=0.01
+2026-05-02 11:10:21 | DEBUG    | bot.client | → POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.01', 'timestamp': 1777700421560}
+2026-05-02 11:10:21 | DEBUG    | bot.client | ← HTTP 401 | body={"code":-2014,"msg":"API-key format invalid."}
+2026-05-02 11:10:21 | ERROR    | bot.client | API error -2014 (HTTP 401): API-key format invalid.
+2026-05-02 11:10:21 | ERROR    | bot.orders | Order placement failed (code=-2014): API-key format invalid.
+2026-05-02 11:11:36 | DEBUG    | __main__ | CLI args: {'verbose': False, 'command': 'place', 'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.01', 'price': '45000', 'stop_price': None, 'func': <function cmd_place at 0x00000152F6D7B420>}
+2026-05-02 11:11:36 | DEBUG    | bot.client | → GET https://testnet.binancefuture.com/fapi/v1/exchangeInfo | params={}
+2026-05-02 11:11:37 | DEBUG    | bot.client | ← HTTP 200 | body={"timezone":"UTC","serverTime":1777452745753,"futuresType":"U_MARGINED","rateLimits":[{"rateLimitType":"REQUEST_WEIGHT","interval":"MINUTE","intervalNum":1,"limit":6000},{"rateLimitType":"ORDERS","interval":"MINUTE","intervalNum":1,"limit":1200},{"rateLimitType":"ORDERS","interval":"SECOND","intervalNum":10,"limit":300}],"exchangeFilters":[],"assets":[{"asset":"USDT","marginAvailable":true,"autoAssetExchange":"-100"},{"asset":"BTC","marginAvailable":true,"autoAssetExchange":"-0.00100000"},{"asse
+2026-05-02 11:11:37 | INFO     | bot.orders | Placing SELL LIMIT order | symbol=BTCUSDT qty=0.01 price=4.5E+4
+2026-05-02 11:11:37 | DEBUG    | bot.client | → POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.01', 'price': '4.5E+4', 'timeInForce': 'GTC', 'timestamp': 1777700497128}
+2026-05-02 11:11:37 | DEBUG    | bot.client | ← HTTP 401 | body={"code":-2014,"msg":"API-key format invalid."}
+2026-05-02 11:11:37 | ERROR    | bot.client | API error -2014 (HTTP 401): API-key format invalid.
+2026-05-02 11:11:37 | ERROR    | bot.orders | Order placement failed (code=-2014): API-key format invalid.
